@@ -1,0 +1,9 @@
+{
+    "model_type": "DQN",
+    "actions": {
+        "0": "WAIT",
+        "1": "BUY",
+        "2": "SELL"
+    },
+    "device": "cpu"
+}
