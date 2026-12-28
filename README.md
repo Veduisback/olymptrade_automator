@@ -1,5 +1,7 @@
 # OlympTrade Automator
 
+LinkedIn Post: https://lnkd.in/p/dek34ece
+
 A Python-based research and paper-trading project for studying short-horizon price movement on the ASIA_X instrument using live quote data, technical indicators, ensemble strategies, and historical backtesting.
 
 > **Current status:** Research / paper trading only. The strategies developed so far have **not demonstrated a stable, repeatable positive P/L**. This repository is intended for experimentation, analysis, and reproducibility.
